@@ -1,10 +1,10 @@
 # Site pessoal
 
-Site pessoal feito para uma atividade de Ciência da Computação na Cesar School.
+Esse site foi feito inicialmente como um projeto para faculdade, mas com o passar do tempo vou adicionar mais informações e melhorar o site à medida que ganho mais experiência
 
 ## Páginas
 
-- `index.html`: apresentação, habilidades e disciplinas
+- `index.html`: apresentação e habilidades 
 - `projetos.html`: projetos Hydrocool e Cofre Seguro
 - `contato.html`: formulário de contato e links
 
@@ -20,4 +20,4 @@ HTML5 semântico, CSS (Flexbox e Grid) e JavaScript puro.
 
 ## Como ver o site
 
-Abra o `index.html` no navegador ou acesse a versão publicada: [link do GitHub Pages aqui]
+Abra o `index.html` no navegador ou acesse a versão publicada: https://rafaelgcblima.github.io
