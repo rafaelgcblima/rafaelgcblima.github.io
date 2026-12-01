@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <title data-i18n="titulo-index">Rafael Góes | Estudante de Ciência da Computação</title>
+  <meta name="description" content="Site pessoal de Rafael Góes, estudante de Ciência da Computação na Cesar School." data-i18n-content="desc-index">
+</head>
+<body>
+  <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="index.html">Rafael Góes</a>
+      <nav aria-label="Principal" data-i18n-aria="nav">
+        <ul class="menu">
+          <li><a href="index.html" aria-current="page" data-i18n="nav-index">Início</a></li>
+          <li><a href="projetos.html" data-i18n="nav-projetos">Projetos</a></li>
+          <li><a href="contato.html" data-i18n="nav-contato">Contato</a></li>
+          <li><button type="button" class="idioma" id="botao-idioma" aria-label="Mudar para inglês">EN</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="wrap">
+        <div>
+          <h1 id="titulo-hero" data-i18n="hero-titulo">Oi, eu sou <span>Rafael Góes</span></h1>
+          <p data-i18n="hero-texto">Estudo Ciência da Computação na Cesar School, em Recife. Estou aprendendo a transformar ideias em código, circuitos e projetos que funcionam.</p>
+          <div class="botoes">
+            <a class="btn" href="projetos.html" data-i18n="ver-projetos">Ver projetos</a>
+            <a class="btn sec" href="contato.html" data-i18n="falar">Falar comigo</a>
+            <a class="btn sec" href="https://github.com/rafaelgcblima">GitHub</a>
+            <a class="btn sec" href="https://www.linkedin.com/in/rafael-g%C3%B3es/">LinkedIn</a>
+          </div>
+        </div>
+        <aside aria-label="Resumo" data-i18n-aria="resumo">
+          <img class="foto" src="foto.jpg" width="600" height="600" alt="Foto de Rafael Góes" data-i18n-alt="foto-alt">
+          <dl class="fatos">
+            <div><dt data-i18n="curso">Curso</dt><dd data-i18n="ccomp">Ciência da Computação</dd></div>
+            <div><dt data-i18n="instituicao">Instituição</dt><dd>Cesar School</dd></div>
+            <div><dt data-i18n="momento">Momento</dt><dd data-i18n="periodo">1º período</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-sobre">
+      <div class="wrap duas-colunas">
+        <div>
+          <h2 id="titulo-sobre" data-i18n="sobre">Sobre mim</h2>
+          <p data-i18n="sobre-p1">Sou estudante do 1º período de Ciência da Computação na Cesar School, em Recife, e tenho grande interesse por tecnologia e desenvolvimento de software.</p>
+          <p data-i18n="sobre-p2">Conheço Python, JavaScript e C++ (aplicado a projetos com Arduino). Hoje, minhas áreas de maior interesse são Desenvolvimento Back-End e Cibersegurança.</p>
+        </div>
+        <div>
+          <h2 data-i18n="habilidades">Habilidades</h2>
+          <ul class="chips">
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>C++</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>Arduino</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <p>© <span id="ano">2026</span> Rafael Góes</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

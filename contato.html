@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <title data-i18n="titulo-contato">Contato | Rafael Góes</title>
+  <meta name="description" content="Entre em contato com Rafael Góes por e-mail, LinkedIn ou GitHub." data-i18n-content="desc-contato">
+</head>
+<body>
+  <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="index.html">Rafael Góes</a>
+      <nav aria-label="Principal" data-i18n-aria="nav">
+        <ul class="menu">
+          <li><a href="index.html" data-i18n="nav-index">Início</a></li>
+          <li><a href="projetos.html" data-i18n="nav-projetos">Projetos</a></li>
+          <li><a href="contato.html" aria-current="page" data-i18n="nav-contato">Contato</a></li>
+          <li><button type="button" class="idioma" id="botao-idioma" aria-label="Mudar para inglês">EN</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="pagina-titulo" aria-labelledby="titulo-pagina">
+      <div class="wrap">
+        <h1 id="titulo-pagina" data-i18n="nav-contato">Contato</h1>
+        <p data-i18n="contato-sub">Quer conversar sobre um projeto, estágio ou oportunidade? Escreva para mim.</p>
+      </div>
+    </section>
+
+    <section class="secao" aria-labelledby="titulo-form">
+      <div class="wrap duas-colunas">
+        <div>
+          <h2 id="titulo-form" data-i18n="enviar-h2">Envie uma mensagem</h2>
+          <form id="form-contato" novalidate>
+            <div>
+              <label for="nome" data-i18n="nome">Nome</label>
+              <input type="text" id="nome" name="nome" autocomplete="name" required>
+              <p class="erro" id="nome-erro"></p>
+            </div>
+            <div>
+              <label for="email" data-i18n="seu-email">Seu e-mail</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+              <p class="erro" id="email-erro"></p>
+            </div>
+            <div>
+              <label for="mensagem" data-i18n="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+              <p class="erro" id="mensagem-erro"></p>
+            </div>
+            <button class="btn" type="submit" data-i18n="enviar-btn">Enviar mensagem</button>
+            <p class="status" id="status" role="status"></p>
+          </form>
+        </div>
+        <aside aria-labelledby="titulo-links">
+          <h2 id="titulo-links" data-i18n="canais">Outros canais</h2>
+          <ul class="lista-contato">
+            <li><a href="https://www.linkedin.com/in/rafael-g%C3%B3es/">LinkedIn</a></li>
+            <li><a href="https://github.com/rafaelgcblima">GitHub</a></li>
+            <li><a href="mailto:r.goes.tech@gmail.com">r.goes.tech@gmail.com</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <p>© <span id="ano">2026</span> Rafael Góes</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
