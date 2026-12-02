@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="dark">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap">
   <link rel="stylesheet" href="style.css">
   <title data-i18n="titulo-projetos">Projetos | Rafael Góes</title>
   <meta name="description" content="Projetos de Rafael Góes, incluindo o Hydrocool e o Cofre Seguro." data-i18n-content="desc-projetos">
@@ -38,38 +38,46 @@
     <section class="secao" aria-labelledby="titulo-destaques">
       <div class="wrap">
         <h2 id="titulo-destaques" data-i18n="destaque">Em destaque</h2>
-        <div class="cards lista">
-          <article class="card">
-            <h3>Hydrocool</h3>
-            <p data-i18n="hydro-desc">Projeto em grupo: um ventilador e umidificador inteligente para paradas de ônibus. Sensores de presença e de temperatura ajustam o funcionamento ao movimento de pessoas e ao clima. A versão final será um protótipo feito com Arduino.</p>
-            <ul class="chips">
+        <div>
+          <article class="projeto">
+            <div class="projeto-cab">
+              <h3>Hydrocool</h3>
+              <ul class="chips">
               <li>Arduino</li>
               <li>C++</li>
               <li>Protoboard</li>
               <li data-i18n="sensor-presenca">Sensor de presença</li>
               <li data-i18n="sensor-temp">Sensor de temperatura</li>
             </ul>
-            <dl class="detalhes">
+            </div>
+            <div class="projeto-corpo">
+              <p data-i18n="hydro-desc">Projeto em grupo: um ventilador e umidificador inteligente para paradas de ônibus. Sensores de presença e de temperatura ajustam o funcionamento ao movimento de pessoas e ao clima. A versão final será um protótipo feito com Arduino.</p>
+              <dl class="detalhes">
               <dt data-i18n="minha-parte">Minha parte</dt>
               <dd data-i18n="hydro-parte">Participei de todo o planejamento, do problema à solução, da montagem física com Arduino e protoboard e da programação do protótipo.</dd>
               <dt data-i18n="aprendi">O que aprendi</dt>
               <dd data-i18n="hydro-aprendi">Aprendi a programar em C++ e a trabalhar com Arduino e componentes físicos.</dd>
             </dl>
-            <p><a href="https://github.com/isaac-correiadv/HydroCU" data-i18n="ver-github">Ver no GitHub</a></p>
+              <p><a href="https://github.com/isaac-correiadv/HydroCU" data-i18n="ver-github">Ver no GitHub</a></p>
+            </div>
           </article>
-          <article class="card">
-            <h3>Cofre Seguro</h3>
-            <p data-i18n="cofre-desc">Projeto em grupo, feito em Python, para gerenciar credenciais digitais. Avalia a força das senhas, organiza as informações e identifica senhas repetidas.</p>
-            <ul class="chips">
+          <article class="projeto">
+            <div class="projeto-cab">
+              <h3>Cofre Seguro</h3>
+              <ul class="chips">
               <li>Python</li>
             </ul>
-            <dl class="detalhes">
+            </div>
+            <div class="projeto-corpo">
+              <p data-i18n="cofre-desc">Projeto em grupo, feito em Python, para gerenciar credenciais digitais. Avalia a força das senhas, organiza as informações e identifica senhas repetidas.</p>
+              <dl class="detalhes">
               <dt data-i18n="minha-parte">Minha parte</dt>
               <dd data-i18n="cofre-parte">Desenvolvi o CRUD e o login geral do sistema.</dd>
               <dt data-i18n="aprendi">O que aprendi</dt>
               <dd data-i18n="cofre-aprendi">Entendi como é a realidade de um software por trás da interface e aprendi conceitos como manipulação de arquivos.</dd>
             </dl>
-            <p><a href="https://github.com/rafaelgcblima/Projeto-CofreSeguro-Gerenciador-de-Credenciais" data-i18n="ver-github">Ver no GitHub</a></p>
+              <p><a href="https://github.com/rafaelgcblima/Projeto-CofreSeguro-Gerenciador-de-Credenciais" data-i18n="ver-github">Ver no GitHub</a></p>
+            </div>
           </article>
         </div>
       </div>
